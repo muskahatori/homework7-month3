@@ -29,9 +29,8 @@ class User extends Person {
   }
 }
 
-// Пример использования
-const person = new Person("Иван", "Иванов");
-person.print(); // Имя: Иван, Фамилия: Иванов
+const person = new Person("Мусака", "Хатори");
+person.print(); 
 
-const user = new User("Мария", "Петрова", "qwerty123");
-user.print(); // Запросит пароль перед выводом
+const user = new User("Джон", "Доуи", "qwerty123");
+user.print(); 
